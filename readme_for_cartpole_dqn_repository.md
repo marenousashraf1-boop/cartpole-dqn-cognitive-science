@@ -55,5 +55,14 @@ cartpole-dqn/
 
 ## Author
 
-- **Name:** [Your Name]
-- **Student ID:** 4241642
+-Team Members
+No.	Name	ID
+1	Menna Salama Hassan	4231019
+2	Yara Talaat Hassan	4241250
+3	Omar Mohamed Soliman Omar	4241465
+4	Nour Harby Mahmoud	4241471
+5	Aya Kamel Zakher	4241640
+6	Marenous Ashraf Gaber	4241642
+7	Fares Gamil Nagy	4241643
+8	Reham Ibrahim Mohamed	4241654
+
