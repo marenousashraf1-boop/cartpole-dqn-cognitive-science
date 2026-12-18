@@ -1,0 +1,29 @@
+Deep Q-Network (DQN) on CartPole-v1
+This repository contains the implementation and experimental results for training a Deep Q-Network (DQN) agent to solve the CartPole-v1 control environment from Gymnasium, completed as part of the Computational Cognitive Science course.
+Overview
+The objective of this project is to balance a pole upright on a moving cart by applying discrete forces (left or right). A DQN agent with Experience Replay and a Target Network is trained to approximate the optimal action-value function Q^*(s, a).
+Repository Structure
+cartpole-dqn/
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── cartpole_dqn_8_tasks.ipynb
+└── assets/
+    ├── fig_env.png
+    ├── fig_random_baseline.png
+    └── fig_state_dynamics.png
+
+Model Architecture
+Input Layer: 4 features (Cart Position, Cart Velocity, Pole Angle, Pole Angular Velocity)Hidden Layer 1: 128 neurons with ReLU activationHidden Layer 2: 128 neurons with ReLU activationOutput Layer: 2 neurons (Q-values for Left and Right actions)
+Key Results
+MetricAverage RewardRandom Agent Baseline~22.3Best Validation Reward422.6Final Test Reward (100 unseen episodes)444.4
+(Note: Ensure the numbers above match your final executed run in the notebook and report.)
+Installation & Usage
+Clone the repository:git clone https://github.com/<your-username>/<your-repo-name>.git
+cd <your-repo-name>
+Install the required dependencies:pip install -r requirements.txt
+Run the notebook:
+Open cartpole_dqn_8_tasks.ipynb in Jupyter Notebook or Google Colab and run all cells sequentially.
+Author
+Team Members
+No.NameID1Menna Salama Hassan42310192Yara Talaat Hassan42412503Omar Mohamed Soliman Omar42414654Nour Harby Mahmoud42414715Aya Kamel Zakher42416406Marenous Ashraf Gaber42416427Fares Gamil Nagy42416438Reham Ibrahim Mohamed4241654
