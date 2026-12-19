@@ -1,0 +1,4 @@
+,parameters,best_val,final_train,test_reward,convergence_episode
+Shallow,17410.0,500.0,493.75,489.65,91.0
+Deep,42562.0,455.8,313.05,475.23,87.0
+Wide,3586.0,215.6,99.4,206.73,68.0

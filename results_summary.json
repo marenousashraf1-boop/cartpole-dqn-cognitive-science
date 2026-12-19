@@ -1,0 +1,88 @@
+{
+  "random_agent_mean": 22.28,
+  "main_run": {
+    "final_train_last20": 493.75,
+    "best_val": 500.0,
+    "final_test_100ep": 489.65
+  },
+  "sweep": {
+    "lr=0.01, hidden=64, buffer=10000": {
+      "best_val": 500.0,
+      "final_train": 481.4,
+      "convergence_episode": 108
+    },
+    "lr=0.01, hidden=128, buffer=10000": {
+      "best_val": 500.0,
+      "final_train": 253.0,
+      "convergence_episode": 92
+    },
+    "lr=0.01, hidden=256, buffer=10000": {
+      "best_val": 179.2,
+      "final_train": 61.25,
+      "convergence_episode": 62
+    },
+    "lr=0.001, hidden=64, buffer=10000": {
+      "best_val": 499.4,
+      "final_train": 122.85,
+      "convergence_episode": 48
+    },
+    "lr=0.001, hidden=128, buffer=10000": {
+      "best_val": 189.4,
+      "final_train": 150.1,
+      "convergence_episode": 61
+    },
+    "lr=0.001, hidden=256, buffer=10000": {
+      "best_val": 116.8,
+      "final_train": 127.65,
+      "convergence_episode": 62
+    },
+    "lr=0.0001, hidden=64, buffer=10000": {
+      "best_val": 76.6,
+      "final_train": 89.15,
+      "convergence_episode": 183
+    },
+    "lr=0.0001, hidden=128, buffer=10000": {
+      "best_val": 213.0,
+      "final_train": 232.65,
+      "convergence_episode": 104
+    },
+    "lr=0.0001, hidden=256, buffer=10000": {
+      "best_val": 257.2,
+      "final_train": 170.65,
+      "convergence_episode": 62
+    },
+    "lr=0.001, hidden=128, buffer=1000": {
+      "best_val": 196.8,
+      "final_train": 406.65,
+      "convergence_episode": 60
+    },
+    "lr=0.001, hidden=128, buffer=50000": {
+      "best_val": 142.4,
+      "final_train": 151.7,
+      "convergence_episode": 61
+    }
+  },
+  "architectures": {
+    "Shallow": {
+      "parameters": 17410,
+      "best_val": 500.0,
+      "final_train": 493.75,
+      "test_reward": 489.65,
+      "convergence_episode": 91
+    },
+    "Deep": {
+      "parameters": 42562,
+      "best_val": 455.8,
+      "final_train": 313.05,
+      "test_reward": 475.23,
+      "convergence_episode": 87
+    },
+    "Wide": {
+      "parameters": 3586,
+      "best_val": 215.6,
+      "final_train": 99.4,
+      "test_reward": 206.73,
+      "convergence_episode": 68
+    }
+  }
+}
